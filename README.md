@@ -18,7 +18,7 @@ A clean, modern, and ad-free desktop GUI for **`yt-dlp`** built with Python and 
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/YOUR-USERNAME/studio-media-downloader.git
+   git clone https://github.com/ostron015-netizen/studio-media-downloader.git
    cd studio-media-downloader
    ```
 
